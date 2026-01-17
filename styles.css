@@ -1,0 +1,55 @@
+/* 浮动按钮样式 */
+
+#bilibili-color-toggle {
+  position: fixed;
+  top: 50%;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  opacity: 0.85;
+}
+
+/* 状态切换时立即变化，无过渡动画 */
+#bilibili-color-toggle.normal,
+#bilibili-color-toggle.inverted {
+  transition: none;
+}
+
+/* 悬停效果保留过渡动画 */
+#bilibili-color-toggle:hover {
+  transition: all 0.3s ease;
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* 正常状态 - 红色背景 */
+#bilibili-color-toggle.normal {
+  background-color: rgba(255, 50, 50, 0.8);
+  background: rgba(255, 50, 50, 0.8);
+}
+
+#bilibili-color-toggle.normal:hover {
+  background-color: rgba(255, 50, 50, 0.9);
+  background: rgba(255, 50, 50, 0.9);
+}
+
+/* 反转状态 - 蓝色背景 */
+#bilibili-color-toggle.inverted {
+  background-color: rgba(0, 100, 255, 0.8);
+  background: rgba(0, 100, 255, 0.8);
+}
+
+#bilibili-color-toggle.inverted:hover {
+  background-color: rgba(0, 100, 255, 0.9);
+  background: rgba(0, 100, 255, 0.9);
+}

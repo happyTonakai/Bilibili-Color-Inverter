@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Bilibili Color Inverter",
+  "version": "1.0",
+  "description": "为Bilibili网站提供颜色反转功能，保护眼睛，减少视觉疲劳",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "contextMenus"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.bilibili.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_title": "Bilibili颜色反转"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
