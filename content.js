@@ -12,9 +12,8 @@ class BilibiliColorInverter {
   }
 
   log(message, type = 'info') {
-    if (this.debugMode || type === 'error') {
-      const prefix = type === 'error' ? '❌' : 'ℹ️';
-      console.log(`Bilibili Color Inverter ${prefix}: ${message}`);
+    if (this.debugMode && type === 'error') {
+      console.log(`Bilibili Color Inverter Error: ${message}`);
     }
   }
 

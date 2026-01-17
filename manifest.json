@@ -4,9 +4,7 @@
   "version": "1.0",
   "description": "为Bilibili网站提供颜色反转功能，保护眼睛，减少视觉疲劳",
   "permissions": [
-    "activeTab",
-    "storage",
-    "contextMenus"
+    "storage"
   ],
   "content_scripts": [
     {
