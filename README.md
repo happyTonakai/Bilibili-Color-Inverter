@@ -13,7 +13,10 @@ A Chrome extension that provides color inversion for Bilibili videos to protect 
 
 ## 安装方法
 
-### 1. 开发者模式安装
+### 1. Chrome 应用商店安装
+直接从 [Chrome 应用商店](https://chromewebstore.google.com/detail/bilibili-color-inverter/mjohakeejgchbihpcjnpgkjhpdcadbdk) 页面安装
+
+### 2. 开发者模式安装
 
 1. 下载项目文件
 2. 打开Chrome浏览器
@@ -22,7 +25,7 @@ A Chrome extension that provides color inversion for Bilibili videos to protect 
 5. 点击"加载已解压的扩展程序"
 6. 选择项目文件夹
 
-### 2. 使用方法
+## 使用方法
 
 1. 访问 bilibili.com 任意页面
 2. 页面右下角出现☀️按钮
@@ -47,7 +50,7 @@ A Chrome extension that provides color inversion for Bilibili videos to protect 
 
 ## 兼容性
 
-- Chrome浏览器 (推荐)
+- Chrome Edge Brave
 - Windows/Mac/Linux
 - 所有B站页面 (视频、首页、直播等)
 
