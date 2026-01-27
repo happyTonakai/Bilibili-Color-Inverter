@@ -1,8 +1,20 @@
 # Bilibili Color Inverter
 
-A Chrome extension that provides color inversion for Bilibili videos to protect your eyes and reduce visual fatigue.
+一个专门为哔哩哔哩视频设计的颜色反转扩展程序，解决白底黑字视频刺眼问题。
 
-一个简洁的Chrome扩展程序，为Bilibili网站提供视频颜色反转功能，保护眼睛减少视觉疲劳。
+## 为什么选择我们？
+
+市面上的深色模式扩展（如 Dark Reader）都是**反转整个网页**，将页面背景变暗、字体变亮。这种方式对普通阅读页面很有效，但**对视频内容几乎无效**——视频播放时是一个独立的画面区域，网页级的深色模式无法穿透。
+
+**我们的扩展专注于视频本身**。当你在全屏观看白底黑字的教学视频、PPT 讲解视频时，只需一键即可将视频颜色反转，黑底白字更护眼。
+
+### 效果展示
+
+原始画面（白底黑字）：
+<img src="screenshot/before.png" width="800">
+
+反转后（黑底白字）：
+<img src="screenshot/after.png" width="800">
 
 ## 功能特点
 
